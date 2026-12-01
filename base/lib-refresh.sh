@@ -649,3 +649,8 @@ sb_refresh_base_artifacts() {
   echo "base artifacts: refreshed (${fp:0:12}, steps=${status}, hooks=${hooks_status})"
   return 0
 }
+
+# The bridge to Kadmo's runners (lib-kadmo-bridge.sh): wraps sb_refresh_server_cli for the
+# agents base/kadmo-bridge.agents names; a no-op for every other agent and caller.
+# shellcheck source=lib-kadmo-bridge.sh
+if [ -f "$(dirname "${BASH_SOURCE[0]}")/lib-kadmo-bridge.sh" ]; then . "$(dirname "${BASH_SOURCE[0]}")/lib-kadmo-bridge.sh"; fi
