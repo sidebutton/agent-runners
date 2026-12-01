@@ -1,0 +1,5 @@
+# base/kadmo-bridge.agents — the agents (AGENT_NAME in ~/.agent-env) that
+# lib-kadmo-bridge.sh moves onto Kadmo's runners and runtime at their next Self
+# Update. One name per line; `*` names every agent. Widen it one agent at a time,
+# each proven on its box before the next.
+agent-3
