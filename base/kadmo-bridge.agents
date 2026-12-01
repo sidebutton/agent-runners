@@ -3,3 +3,6 @@
 # Update. One name per line; `*` names every agent. Widen it one agent at a time,
 # each proven on its box before the next.
 agent-3
+agent-4
+agent-awswb0-fermi
+agent-2
